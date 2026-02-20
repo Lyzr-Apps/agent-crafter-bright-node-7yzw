@@ -1,0 +1,98 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "699837ee0b3f0d6fd42f7947",
+  "description": "Coordinates SEO research and content writing workflow; routes topic brief to SEO agent, passes insights to content writer, and aggregates final output (keyword report + landing page copy).",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "seo_report": {
+      "target_keywords": [
+        {
+          "keyword": "string",
+          "volume": "string",
+          "difficulty": "string",
+          "intent": "string"
+        }
+      ],
+      "competitive_insights": [
+        "string"
+      ],
+      "content_structure": {
+        "suggested_h1": "string",
+        "suggested_h2s": [
+          "string"
+        ],
+        "recommended_word_count": "string",
+        "content_type": "string"
+      },
+      "quick_wins": [
+        {
+          "keyword": "string",
+          "reason": "string"
+        }
+      ]
+    },
+    "landing_page_copy": {
+      "headline": "string",
+      "subheadlines": [
+        "string"
+      ],
+      "body_sections": [
+        {
+          "header": "string",
+          "content": "string"
+        }
+      ],
+      "meta_description": "string",
+      "cta_suggestions": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "seo_report": {
+      "target_keywords": [
+        {
+          "keyword": "sample string",
+          "volume": "sample string",
+          "difficulty": "sample string",
+          "intent": "sample string"
+        }
+      ],
+      "competitive_insights": [
+        "sample string"
+      ],
+      "content_structure": {
+        "suggested_h1": "sample string",
+        "suggested_h2s": [
+          "sample string"
+        ],
+        "recommended_word_count": "sample string",
+        "content_type": "sample string"
+      },
+      "quick_wins": [
+        {
+          "keyword": "sample string",
+          "reason": "sample string"
+        }
+      ]
+    },
+    "landing_page_copy": {
+      "headline": "sample string",
+      "subheadlines": [
+        "sample string"
+      ],
+      "body_sections": [
+        {
+          "header": "sample string",
+          "content": "sample string"
+        }
+      ],
+      "meta_description": "sample string",
+      "cta_suggestions": [
+        "sample string"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "699837ee0b3f0d6fd42f794b",
+  "description": "Generates ad creative images (banners, social ads, display creatives) based on the landing page content and campaign brief using DALL-E-3.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "creative_description": "string",
+    "design_rationale": "string",
+    "suggested_formats": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "creative_description": "sample string",
+    "design_rationale": "sample string",
+    "suggested_formats": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

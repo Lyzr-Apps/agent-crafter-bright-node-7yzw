@@ -1,0 +1,35 @@
+{
+  "agents": {
+    "marketing_coordinator": {
+      "agent_id": "699837ee0b3f0d6fd42f7947",
+      "type": "manager",
+      "name": "Marketing Coordinator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": ["699837d06b3b90a00be026e2", "699837d09001d9f46a0ef702"]
+    },
+    "seo_research_agent": {
+      "agent_id": "699837d06b3b90a00be026e2",
+      "type": "sub-agent",
+      "name": "SEO Research Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "content_writer_agent": {
+      "agent_id": "699837d09001d9f46a0ef702",
+      "type": "sub-agent",
+      "name": "Content Writer Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "graphic_designer_agent": {
+      "agent_id": "699837ee0b3f0d6fd42f794b",
+      "type": "independent",
+      "name": "Graphic Designer Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_image_output": true,
+      "image_output_config": {"model": "dall-e-3"}
+    }
+  }
+}

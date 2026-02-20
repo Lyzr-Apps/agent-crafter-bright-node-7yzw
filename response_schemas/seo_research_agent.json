@@ -1,0 +1,30 @@
+{
+  "agent_name": "SEO Research Agent",
+  "agent_id": "699837d06b3b90a00be026e2",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "target_keywords": [
+      {
+        "keyword": "string",
+        "volume": "string",
+        "difficulty": "string",
+        "intent": "string"
+      }
+    ],
+    "competitive_insights": ["string"],
+    "content_structure": {
+      "suggested_h1": "string",
+      "suggested_h2s": ["string"],
+      "recommended_word_count": "string",
+      "content_type": "string"
+    },
+    "quick_wins": [
+      {
+        "keyword": "string",
+        "reason": "string"
+      }
+    ]
+  }
+}

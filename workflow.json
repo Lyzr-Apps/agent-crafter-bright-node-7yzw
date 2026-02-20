@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Campaign Brief Input", "nodeCategory": "input"},
+    {"id": "marketing_coordinator", "type": "Agent", "label": "Marketing Coordinator (Manager)", "nodeCategory": "agent"},
+    {"id": "seo_research_agent", "type": "Agent", "label": "SEO Research Agent", "nodeCategory": "agent"},
+    {"id": "content_writer_agent", "type": "Agent", "label": "Content Writer Agent", "nodeCategory": "agent"},
+    {"id": "graphic_designer_agent", "type": "Agent", "label": "Graphic Designer Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Campaign Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "marketing_coordinator"},
+    {"source": "marketing_coordinator", "target": "seo_research_agent"},
+    {"source": "marketing_coordinator", "target": "content_writer_agent"},
+    {"source": "marketing_coordinator", "target": "graphic_designer_agent"},
+    {"source": "graphic_designer_agent", "target": "output_node"}
+  ]
+}
